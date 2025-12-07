@@ -1,0 +1,31 @@
+{
+  "mode": "weekly",
+  "test_loss_mse": 0.013016664423048496,
+  "epochs": 5,
+  "training_samples": 1792,
+  "features": [
+    "days_to_expiry",
+    "strike_price",
+    "spot_price",
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume",
+    "oi",
+    "iv_calculated",
+    "delta",
+    "gamma",
+    "theta",
+    "vega",
+    "rho",
+    "rsi",
+    "macd",
+    "macd_signal",
+    "macd_hist",
+    "bb_upper",
+    "bb_middle",
+    "bb_lower",
+    "vwap"
+  ]
+}
